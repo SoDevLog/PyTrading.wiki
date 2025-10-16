@@ -23,7 +23,7 @@ Afficher d'autres options -> Propriétés
 - Dans la fenêtre propriété : 
 
 <div align="center">
-  <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/debloque_zip.png" alt="Débloquer le zip" />
+  <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/install/debloque_zip.png" alt="Débloquer le zip" />
 </div>
 
 ## 📁 3. Extraire tout
@@ -39,19 +39,19 @@ Cliquez sur **tradinginpython_setup.exe**
 Vous aurez certainement la fenêtre suivante : 
 
 <div align="center">
-  <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/Securite-windows.png" alt="Sécurité windows" />
+  <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/install/Securite-windows.png" alt="Sécurité windows" />
 </div>
 
 Cliquer pour faire apparaitre le bouton : 
 
 <div align="center">
-  <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/securite-windows-2.png" alt="Exécutez quand même" />
+  <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/install/securite-windows-2.png" alt="Exécutez quand même" />
 </div>
 
 Vous arrivez enfin au début de l'installeur : 
 
 <div align="center">
-  <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/installation-TradingInPython.png" alt="Exécutez quand même" />
+  <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/install/installation-TradingInPython.png" alt="Exécutez quand même" />
 </div>
 
 Cliquez sur le bouton "Suivant" pour lancer l'installation ...
