@@ -22,7 +22,7 @@ Afficher d'autres options -> Propriétés
 - Dans la fenêtre propriété : 
 
 <div align="center">
-  <img src="[https://github.com/SoDevLog/PyTrading/tree/main/images]" alt="Débloquer le zip" />
+  <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/debloque_zip.png" alt="Débloquer le zip" />
 </div>
 
 
