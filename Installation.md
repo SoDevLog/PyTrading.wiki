@@ -22,7 +22,7 @@ Afficher d'autres options -> Propriétés
 - Dans la fenêtre propriété : 
 
 <div align="center">
-  <img src="../../blob/main/images/debloque_zip.png" alt="Débloquer le zip" />
+  <img src="../images/debloque_zip.png" alt="Débloquer le zip" />
 </div>
 
 
