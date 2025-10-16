@@ -10,7 +10,7 @@
 
 3. Sous la section **Assets**, téléchargez le fichier :
 
-tradinginpython_setup.zip
+> > **tradinginpython_setup.zip**
 
 ## 📂 2. Débloqué le fichier zip
 
