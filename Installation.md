@@ -14,7 +14,7 @@
 
 ## 📂 2. Débloqué le fichier zip
 
-1. Une fois le téléchargement terminé, **ne double-cliquez pas directement sur le ZIP**. Il vous faut d'abord le débloquer.
+Une fois le téléchargement terminé, **ne double-cliquez pas directement sur le ZIP**. Il vous faut d'abord le débloquer.
 
 Faites un clic droit dessus et choisissez :
 
