@@ -8,6 +8,7 @@ Ce wiki vous guide dans l’installation et l’utilisation de l'application de 
 
 - [Installation pour Windows](Installation)
 - [Premiers pas avec l’application](https://www.trading-et-data-analyses.com/p/documentation-plateforme-de-trading.html)
+- [Les formations au trading technique](https://www.trading-et-data-analyses.com/search/label/Formation)
 
 ## 💬 Support
 
