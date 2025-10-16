@@ -10,31 +10,36 @@
 
 3. Sous la section **Assets**, téléchargez le fichier :
 
-> * **tradinginpython_setup.zip**
+> - **tradinginpython_setup.zip**
 
 ## 📂 2. Débloqué le fichier zip
 
-1. Une fois le téléchargement terminé, **ne double-cliquez pas directement sur le ZIP**.  
+1. Une fois le téléchargement terminé, **ne double-cliquez pas directement sur le ZIP**. Il vous faut d'abord le débloquer.
 
 Faites un clic droit dessus et choisissez :
 
-Afficher d'autres options -> Propriétés
+- **"Afficher d'autres options"** -> **"Propriétés"** (tout en bas)
 
-- Dans la fenêtre propriété : 
+- Dans la fenêtre Propriété : 
 
 <div align="center">
   <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/install/debloque_zip.png" alt="Débloquer le zip" />
 </div>
 
+1. Cocher "Débloquer"
+2. Cliquez sur "Appliquer"
+
 ## 📁 3. Extraire tout
 
-Faites un clic droit sur le fichier zip et choisissez "Extraire tout"
+Faites un clic droit sur le fichier zip et choisissez **"Extraire tout"**
 
-Cliquez sur Extraire
+- Dans la fenêtre **"Extraire les fichiers compressés"** Cliquez sur **"Extraire"**
 
 ## 🈸 4. Exécuter l'installeur pour Windows
 
-Cliquez sur **tradinginpython_setup.exe**
+Dans l'archive décompressée :
+
+- Cliquez sur **tradinginpython_setup.exe**
 
 Vous aurez certainement la fenêtre suivante : 
 
@@ -42,19 +47,19 @@ Vous aurez certainement la fenêtre suivante :
   <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/install/Securite-windows.png" alt="Sécurité windows" />
 </div>
 
-Cliquer pour faire apparaitre le bouton : 
+Cliquer pour faire apparaitre le bouton **"Exécutez quand même"** : 
 
 <div align="center">
   <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/install/securite-windows-2.png" alt="Exécutez quand même" />
 </div>
 
-Vous arrivez enfin au début de l'installeur : 
+Vous arrivez enfin dans la fenêtre l'installeur de **TradingInPython** : 
 
 <div align="center">
   <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/install/installation-TradingInPython.png" alt="Exécutez quand même" />
 </div>
 
-Cliquez sur le bouton "Suivant" pour lancer l'installation ...
+Cliquez sur le bouton **"Suivant"** pour lancer l'installation ...
 
 
 
