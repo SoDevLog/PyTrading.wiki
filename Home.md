@@ -1,17 +1,17 @@
 Welcome to the PyTrading wiki!
 
-# 🧠 Bienvenue sur le Wiki de PyTrading/TradingInPython
+# 🧠 Welcome to the PyTrading/TradingInPython Wiki
 
-Ce wiki vous guide dans l’installation et l’utilisation de l'application de trading technique **TradingInPython**.
+This wiki guides you through installing and using the technical trading application **TradingInPython**.
 
-## 🚀 Démarrer
+## 🚀 Start up
 
-- [Installation pour Windows](Installation)
-- [Premiers pas avec l’application](https://www.trading-et-data-analyses.com/p/documentation-plateforme-de-trading.html)
-- [Les formations au trading technique](https://www.trading-et-data-analyses.com/search/label/Formation)
+- [Installation for Windows](Installation)
+- [User Guide](https://www.trading-et-data-analyses.com/p/documentation-plateforme-de-trading.html)
+- [Technical trading training](https://www.trading-et-data-analyses.com/search/label/Formation)
 
 ## 💬 Support
 
-En cas de question ou de bug :  
-👉 [Ouvrir une issue](https://github.com/SoDevLog/PyTrading/issues)
+In case of questions or bugs:
+👉 [Open an issue](https://github.com/SoDevLog/PyTrading/issues)
 
