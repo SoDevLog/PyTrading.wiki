@@ -6,7 +6,7 @@
 
    👉 [https://github.com/SoDevLog/PyTrading/releases](https://github.com/SoDevLog/PyTrading/releases)
 
-2. Cliquez sur la **dernière version stable** (par exemple `v1.6.2`).
+2. Cliquez sur la **dernière version stable** (par exemple `v1.7.0`).
 
 3. Sous la section **Assets**, téléchargez le fichier :
 
