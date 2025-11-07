@@ -10,7 +10,7 @@ All you have in the Blog [Trading and data analyses](https://www.trading-et-data
 
 - [Installation for Windows](Installation)
 - [User's Guide](https://www.trading-et-data-analyses.com/p/documentation-plateforme-de-trading.html)
-- [New User's Guide](https://mabyre.github.io/TradingInPython-doc/)
+- **[New User's Guide](https://mabyre.github.io/TradingInPython-doc/)**
 - [Technical Trading Training](https://www.trading-et-data-analyses.com/search/label/Formation)
 
 ## 💬 Support
