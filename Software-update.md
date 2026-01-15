@@ -21,7 +21,7 @@ Vous avez installé le logiciel lors d'une <a href="https://github.com/SoDevLog/
 
 Exemple avec le commit :
 
-- <a href="https://github.com/SoDevLog/PyTrading/commit/5038c51940636dee288c84876bdd98a18d2add33" target="_blank">bug correction on directory creation of TradingInPython\screeners\advanced_alerts\</a>
+- <a href="https://github.com/SoDevLog/PyTrading/commit/5038c51940636dee288c84876bdd98a18d2add33" target="_blank">bug correction on directory creation of TradingInPython\screeners\advanced_alerts</a>
 
 Vous pouvez retrouver ce commit dans la liste de tous les commit :
 
