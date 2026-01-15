@@ -21,7 +21,7 @@ Vous avez installé le logiciel lors d'une <a href="https://github.com/SoDevLog/
 
 Exemple avec le commit :
 
-[bug correction on directory creation of TradingInPython\screeners\advanced_alerts\](https://github.com/SoDevLog/PyTrading/commit/5038c51940636dee288c84876bdd98a18d2add33)
+[bug correction on directory creation of TradingInPython-screeners-advanced_alerts](https://github.com/SoDevLog/PyTrading/commit/5038c51940636dee288c84876bdd98a18d2add33)
 
 Vous récupérer le Repo par votre outil Git.
 
