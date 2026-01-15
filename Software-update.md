@@ -15,7 +15,7 @@ Cliquez sur l'image pour aller à la page principale faire un Clone du Repo.
 
 3. Vous pouvez également télécharger tout le zip
 
-## Faire une mise à jour partielle
+## 📂 Faire une mise à jour partielle
 
 Vous avez installé le logiciel lors d'une <a href="https://github.com/SoDevLog/PyTrading/releases" target="_blank">release</a>. Mais vous souhaitez profiter de la correction d'un bug ou d'une nouvelle fonctionnalité avant la prochaine release.
 
