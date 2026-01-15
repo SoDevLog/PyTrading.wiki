@@ -1,4 +1,4 @@
-Vous n'êtes pas obligé d'attendre la prochaine **release** pour profiter des améliorations corrections de bug ou nouvelles fonctionnalités. Vous pouvez également clôner le Repo GitHub et faire une mise à jour partielle de votre version installée.
+Vous n'êtes pas obligé d'attendre la prochaine **release** pour profiter des améliorations des corrections de bug ou des nouvelles fonctionnalités. Vous pouvez également cloner le Repo GitHub et faire une mise à jour partielle de votre version installée.
 
 <div align="center">
   <a href="https://github.com/SoDevLog/PyTrading/" target="_blank" title="Faire un clone du projet TradingInPython">
@@ -21,7 +21,11 @@ Vous avez installé le logiciel lors d'une <a href="https://github.com/SoDevLog/
 
 Exemple avec le commit :
 
-[bug correction on directory creation of TradingInPython-screeners-advanced_alerts](https://github.com/SoDevLog/PyTrading/commit/5038c51940636dee288c84876bdd98a18d2add33)
+- <a href="https://github.com/SoDevLog/PyTrading/commit/5038c51940636dee288c84876bdd98a18d2add33" target="_blank">bug correction on directory creation of TradingInPython\screeners\advanced_alerts\</a>
+
+Vous pouvez retrouver ce commit dans la liste de tous les commit :
+
+- <a href="https://github.com/SoDevLog/PyTrading/commits/main/" target="_blank">Liste de tous les commit</a>
 
 Vous récupérer le Repo par votre outil Git.
 
@@ -29,9 +33,11 @@ Vous voyez que ce commit concerne le fichier :
 
 - TradingInPython/_internal/screeners/stocks_monitor.cp39-win_amd64.pyd
 
-Vous remplacer le fichier existant dans votre installation par ce fichier. 
+Vous remplacer le fichier existant dans votre installation par ce fichier.
 
 Et vous avez corrigé votre installation.
+
+WARNING : Cette procédure est plutôt réservée à ceux qui maitrise l'installation logicielle.
 
 
 
