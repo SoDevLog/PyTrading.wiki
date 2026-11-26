@@ -8,17 +8,27 @@ Hope this can help you to dive in the trading world.
 
 This wiki guides you through installing and using the technical trading application **TradingInPython**.
 
-All you have in the Blog [Trading and data analyses](https://www.trading-et-data-analyses.com) can be translated in **any language** thanks to Google Translation. Just choose your language in "Traduire" on the blog's left menu.
+All you have in the Blog :
+ 
+- [Trading and data analyses](https://www.trading-et-data-analyses.com) 
+
+can be translated in **any language** thanks to Google Translation. Just choose your language in "Traduire" on the blog's left menu.
 
 ## 🚀 Start up
 
+- [Download](https://www.trading-et-data-analyses.com/p/plateforme-de-trading-technique.html) 
 - [Installation for Windows](Installation)
-- [User's Guide](https://www.trading-et-data-analyses.com/p/documentation-plateforme-de-trading.html)
-- **[New User's Guide](https://mabyre.github.io/TradingInPython-doc/)**
-- [Technical Trading Formation](https://www.trading-et-data-analyses.com/search/label/Formation)
+- [User's Guide](https://trading-in-python.sodevlog.com/)
+- [Formation to Technical trading](https://www.trading-et-data-analyses.com/p/formations.html)
+- [All formations to Technical Trading ](https://www.trading-et-data-analyses.com/search/label/Formation)
 
 ## 💬 Support
 
-In case of questions or bugs:
-👉 [Open an issue](https://github.com/SoDevLog/PyTrading/issues)
+You are développer, in case of questions or bugs:
+
+- 🐛 [Open an issue](https://github.com/SoDevLog/PyTrading/issues)
+
+You are user, report a question a problem you have:
+
+- 👉 [Contact support](https://www.trading-et-data-analyses.com/p/formulaire-de-contact.html)
 
