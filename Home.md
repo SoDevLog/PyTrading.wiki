@@ -16,11 +16,11 @@ can be translated in **any language** thanks to Google Translation. Just choose 
 
 ## 🚀 Start up
 
-- [Download](https://www.trading-et-data-analyses.com/p/plateforme-de-trading-technique.html) 
-- [Installation for Windows](Installation)
-- [User's Guide](https://trading-in-python.sodevlog.com/)
-- [Formation to Technical trading](https://www.trading-et-data-analyses.com/p/formations.html)
-- [All formations to Technical Trading ](https://www.trading-et-data-analyses.com/search/label/Formation)
+- 📦 [Download](https://www.trading-et-data-analyses.com/p/plateforme-de-trading-technique.html) 
+- 🛠️ [Installation for Windows](Installation)
+- 📚 [User's Guide](https://trading-in-python.sodevlog.com/)
+- 📊 [Formation to Technical trading](https://www.trading-et-data-analyses.com/p/formations.html)
+- 📈 [All formations to Technical Trading ](https://www.trading-et-data-analyses.com/search/label/Formation)
 
 ## 💬 Support
 
