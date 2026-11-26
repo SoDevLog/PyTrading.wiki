@@ -24,7 +24,7 @@ All this blog can be translated in **any language** thanks to Google Translation
 
 ## 💬 Support
 
-You are developper, in case of questions or bugs:
+You are developer, in case of questions or bugs:
 
 - 🐛 [Open an issue](https://github.com/SoDevLog/PyTrading/issues)
 
