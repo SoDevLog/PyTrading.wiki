@@ -69,7 +69,7 @@ Cliquez sur le bouton **"Suivant"** pour lancer l'installation ...
 
 Bienvenu dans le monde du trading technique de **TradingInPython**.
 
-## Pour continuer
+## 📈 Pour continuer
 
 📚 [Documentation TradingInPython](https://trading-in-python.sodevlog.com/)
 
