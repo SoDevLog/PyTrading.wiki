@@ -71,9 +71,9 @@ Bienvenu dans le monde du trading technique de **TradingInPython**.
 
 ## Pour continuer
 
-📚 [Documentation](https://trading-in-python.sodevlog.com/)
+📚 [Documentation TradingInPython](https://trading-in-python.sodevlog.com/)
 
-🪙 [Abonnement](https://www.trading-et-data-analyses.com/p/abonnement.html)
+🪙 [Abonnement à la plateforme](https://www.trading-et-data-analyses.com/p/abonnement.html)
 
 
 
