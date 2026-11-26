@@ -1,5 +1,9 @@
 Welcome to the PyTrading wiki!
 
+In english in french why all in english why not all in french, trading is a world where you must understand english and the french is for those frenchies does want to read some french for a better understanding. For the others today translate tools are so easy to user.
+
+Hope this can help you to dive in the trading world.
+
 # 🧠 Welcome to the PyTrading/TradingInPython Wiki
 
 This wiki guides you through installing and using the technical trading application **TradingInPython**.
