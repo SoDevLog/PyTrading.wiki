@@ -24,11 +24,11 @@ can be translated in **any language** thanks to Google Translation. Just choose 
 
 ## 💬 Support
 
-You are développer, in case of questions or bugs:
+You are developper, in case of questions or bugs:
 
 - 🐛 [Open an issue](https://github.com/SoDevLog/PyTrading/issues)
 
-You are user, report a question a problem you have:
+You are user, report in french or english a question a problem you have:
 
 - 👉 [Contact support](https://www.trading-et-data-analyses.com/p/formulaire-de-contact.html)
 
