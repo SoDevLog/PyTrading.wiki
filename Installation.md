@@ -2,15 +2,21 @@
 
 ## 📦 1. Télécharger le fichier ZIP de la release
 
-1. Rendez-vous sur la page des releases du projet :
+Vous souhaitez faire un tour parmi les versions du logiciel TradingInPython : 
+
+Rendez-vous sur la page des releases du projet :
 
    👉 [https://github.com/SoDevLog/PyTrading/releases](https://github.com/SoDevLog/PyTrading/releases)
 
-2. Cliquez sur la **dernière version stable** (par exemple `v1.7.0`).
+Cliquez sur la **dernière version stable** (par exemple `v2.3.0`).
 
-3. Sous la section **Assets**, téléchargez le fichier :
+Sous la section **Assets**, téléchargez le fichier :
 
-> - **tradinginpython_setup.zip**
+- **tradinginpython_setup.zip**
+
+### Téléchargez directement la dernière release
+
+- [tradinginpython_setup.zip](https://github.com/SoDevLog/PyTrading/releases/latest/download/tradinginpython_setup.zip)
 
 ## 📂 2. Débloqué le fichier zip
 
@@ -20,7 +26,7 @@ Faites un clic droit dessus et choisissez :
 
 - **"Afficher d'autres options"** -> **"Propriétés"** (tout en bas)
 
-- Dans la fenêtre Propriété : 
+- Dans la fenêtre **Propriété** : 
 
 <div align="center">
   <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/install/debloque_zip.png" alt="Débloquer le zip" />
