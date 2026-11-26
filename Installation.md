@@ -32,8 +32,8 @@ Faites un clic droit dessus et choisissez :
   <img src="https://github.com/SoDevLog/PyTrading/blob/main/images/install/debloque_zip.png" alt="Débloquer le zip" />
 </div>
 
-1. Cocher "Débloquer"
-2. Cliquez sur "Appliquer"
+1. Cocher **"Débloquer"**
+2. Puis cliquez sur **"Appliquer"**
 
 ## 📁 3. Extraire tout
 
@@ -67,7 +67,11 @@ Vous arrivez enfin dans la fenêtre l'installeur de **TradingInPython** :
 
 Cliquez sur le bouton **"Suivant"** pour lancer l'installation ...
 
+Bienvenu dans le monde du trading de **TradingInPython**.
 
+📚 [Documentation](https://trading-in-python.sodevlog.com/)
+
+🪙 [Abonnement](https://www.trading-et-data-analyses.com/p/abonnement.html)
 
 
 
