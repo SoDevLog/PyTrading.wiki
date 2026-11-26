@@ -4,4 +4,4 @@ You simply got to go to :
 
 Think to replace **UserName** by your user's name.
 
-And click on **uninstall.exe**
+And click on **uninstall000.exe**
