@@ -67,7 +67,9 @@ Vous arrivez enfin dans la fenêtre l'installeur de **TradingInPython** :
 
 Cliquez sur le bouton **"Suivant"** pour lancer l'installation ...
 
-Bienvenu dans le monde du trading de **TradingInPython**.
+Bienvenu dans le monde du trading technique de **TradingInPython**.
+
+## Pour continuer
 
 📚 [Documentation](https://trading-in-python.sodevlog.com/)
 
